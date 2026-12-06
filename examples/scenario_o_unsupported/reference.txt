@@ -1,0 +1,1 @@
+Cancellations are allowed before dispatch. A $10 fee applies after dispatch.

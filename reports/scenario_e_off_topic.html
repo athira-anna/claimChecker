@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Claim verification report</title>
+  <style>
+    :root { color-scheme: light; font: 16px/1.5 system-ui, sans-serif; color: #18212f; background: #f3f5f8; }
+    body { max-width: 900px; margin: 0 auto; padding: 32px 20px; }
+    header, .claim { background: white; border: 1px solid #dce2ea; border-radius: 12px; padding: 20px 24px; margin-bottom: 16px; }
+    h1 { margin: 0 0 8px; font-size: 1.7rem; } h2 { margin: 0; font-size: 1.1rem; overflow-wrap: anywhere; }
+    .meta, .summary { color: #526174; margin: 4px 0; } .claim-heading { display: flex; justify-content: space-between; gap: 16px; align-items: flex-start; }
+    .verdict { flex: none; font-weight: 700; font-size: .82rem; padding: 4px 9px; border-radius: 999px; }
+    .supported { color: #17603a; background: #e5f5eb; } .partially_supported { color: #805400; background: #fff2cf; } .not_supported, .contradicted { color: #9a2d2d; background: #fde8e8; } .off_topic { color: #475569; background: #e9eef5; }
+    blockquote { margin: 16px 0 0; padding: 12px 16px; background: #f5f7fa; border-left: 3px solid #8a9bb0; white-space: pre-wrap; overflow-wrap: anywhere; }
+    a { color: #1257a6; } #reference-document li { padding: 6px 8px; scroll-margin-top: 20px; }
+    #reference-document li:target { background: #fff2cf; border-radius: 5px; }
+    .empty { color: #526174; } .note { border-left: 4px solid #d9a441; padding: 12px 16px; background: #fff8e8; border-radius: 6px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Claim verification report</h1>
+    <p class="meta">Reference: reference.txt<br>Answer: answer.txt</p>
+    <p class="summary">1 claims · 0 supported · 0 partially supported · 0 contradicted · 0 not supported · 1 off topic</p>
+  </header>
+  <article class="claim"><div class="claim-heading"><h2>The downtown store has a rooftop garden and sells handmade pottery.</h2><span class="verdict off_topic">OFF TOPIC</span></div><p>The claim has no meaningful content-word overlap with the reference, so it appears off topic.</p><blockquote><strong>Reference evidence</strong><br>No matching evidence found.</blockquote></article>
+  <section>
+    <h2>Required facts left out</h2>
+    <p class="empty">No explicitly mandatory facts appear to be missing.</p>
+  </section>
+  <section class="note">
+    <strong>Where this checker can get it wrong</strong>
+    <p>It relies on sentence splitting, hand-picked synonyms, and word overlap. It can miss paraphrases or mistake shared words for shared meaning; review the evidence before relying on a verdict. Only statements with explicit mandatory wording are checked for omissions.</p>
+  </section>
+  <section id="reference-document" class="claim">
+    <h2>Reference document: reference.txt</h2>
+    <ol><li id="reference-sentence-1">Returns are accepted within 30 days of purchase.</li><li id="reference-sentence-2">Refunds are issued within 5 business days after approval.</li></ol>
+  </section>
+</body>
+</html>

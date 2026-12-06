@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>All example claim-check reports</title>
+  <style>
+    :root { color-scheme: light; font: 16px/1.5 system-ui, sans-serif; color: #18212f; background: #f3f5f8; }
+    body { max-width: 900px; margin: 0 auto; padding: 32px 20px; }
+    header, .claim { background: white; border: 1px solid #dce2ea; border-radius: 12px; padding: 20px 24px; margin-bottom: 16px; }
+    h1 { margin: 0 0 8px; font-size: 1.7rem; } h2 { margin: 0; font-size: 1.1rem; overflow-wrap: anywhere; }
+    .meta, .summary { color: #526174; margin: 4px 0; } .claim-heading { display: flex; justify-content: space-between; gap: 16px; align-items: flex-start; }
+    .verdict { flex: none; font-weight: 700; font-size: .82rem; padding: 4px 9px; border-radius: 999px; }
+    .supported { color: #17603a; background: #e5f5eb; } .partially_supported { color: #805400; background: #fff2cf; } .not_supported, .contradicted { color: #9a2d2d; background: #fde8e8; } .off_topic { color: #475569; background: #e9eef5; }
+    blockquote { margin: 16px 0 0; padding: 12px 16px; background: #f5f7fa; border-left: 3px solid #8a9bb0; white-space: pre-wrap; overflow-wrap: anywhere; }
+    a { color: #1257a6; } #reference-document li { padding: 6px 8px; scroll-margin-top: 20px; }
+    #reference-document li:target { background: #fff2cf; border-radius: 5px; }
+    .empty { color: #526174; } .note { border-left: 4px solid #d9a441; padding: 12px 16px; background: #fff8e8; border-radius: 6px; }
+  </style>
+  <style>.scenario { border-top: 3px solid #cbd5e1; margin-top: 36px; padding-top: 20px; } nav { background: white; border: 1px solid #dce2ea; border-radius: 12px; padding: 20px 24px; }</style>
+</head>
+<body>
+  <header>
+    <h1>All example claim-check reports</h1>
+    <p class="summary">24 scenarios · 26 claims</p>
+    <p class="summary">9 supported · 4 partially supported · 5 contradicted · 4 not supported · 4 off topic</p>
+  </header>
+  <nav><h2>Scenarios</h2><ol><li><a href="#scenario-1">scenario_a_supported</a></li><li><a href="#scenario-2">scenario_b_unsupported</a></li><li><a href="#scenario-3">scenario_c_partial</a></li><li><a href="#scenario-4">scenario_d_contradicted</a></li><li><a href="#scenario-5">scenario_e_off_topic</a></li><li><a href="#scenario-6">scenario_f_required_omission</a></li><li><a href="#scenario-7">scenario_g_supported</a></li><li><a href="#scenario-8">scenario_h_unsupported</a></li><li><a href="#scenario-9">scenario_i_partial</a></li><li><a href="#scenario-10">scenario_j_contradicted</a></li><li><a href="#scenario-11">scenario_k_off_topic</a></li><li><a href="#scenario-12">scenario_l_required_omission</a></li><li><a href="#scenario-13">scenario_m_supported</a></li><li><a href="#scenario-14">scenario_n_supported</a></li><li><a href="#scenario-15">scenario_o_unsupported</a></li><li><a href="#scenario-16">scenario_p_unsupported</a></li><li><a href="#scenario-17">scenario_q_partial</a></li><li><a href="#scenario-18">scenario_r_partial</a></li><li><a href="#scenario-19">scenario_s_contradicted</a></li><li><a href="#scenario-20">scenario_t_contradicted</a></li><li><a href="#scenario-21">scenario_u_off_topic</a></li><li><a href="#scenario-22">scenario_v_off_topic</a></li><li><a href="#scenario-23">scenario_w_required_omission</a></li><li><a href="#scenario-24">scenario_x_required_omission</a></li></ol></nav>
+  <section id="scenario-1" class="scenario">
+  <header>
+    <h1>Claim verification report</h1>
+    <p class="meta">Reference: scenario_a_supported/reference.txt<br>Answer: scenario_a_supported/answer.txt</p>
+    <p class="summary">2 claims · 2 supported · 0 partially supported · 0 contradicted · 0 not supported · 0 off topic</p>
+  </header>
+  <article class="claim"><div class="claim-heading"><h2>Customers can return products within 30 days of purchase.</h2><span class="verdict supported">SUPPORTED</span></div><p>All 1 claim clause(s) meet the 70% content-word overlap threshold, with matching numbers and negation.</p><blockquote><strong>Reference evidence</strong><br><a href="#scenario-1-reference-sentence-1">Returns are accepted within 30 days of purchase if the product is unused and in its original packaging.</a></blockquote></article><article class="claim"><div class="claim-heading"><h2>Refunds are issued to the original payment method within 5 business days after approval.</h2><span class="verdict supported">SUPPORTED</span></div><p>All 1 claim clause(s) meet the 70% content-word overlap threshold, with matching numbers and negation.</p><blockquote><strong>Reference evidence</strong><br><a href="#scenario-1-reference-sentence-2">Refunds are issued to the original payment method within 5 business days after approval.</a></blockquote></article>
+  <section>
+    <h2>Required facts left out</h2>
+    <p class="empty">No explicitly mandatory facts appear to be missing.</p>
+  </section>
+  <section class="note">
+    <strong>Where this checker can get it wrong</strong>
+    <p>It relies on sentence splitting, hand-picked synonyms, and word overlap. It can miss paraphrases or mistake shared words for shared meaning; review the evidence before relying on a verdict. Only statements with explicit mandatory wording are checked for omissions.</p>
+  </section>
+  <section id="scenario-1-reference-document" class="claim">
+    <h2>Reference document: scenario_a_supported/reference.txt</h2>
+    <ol><li id="scenario-1-reference-sentence-1">Returns are accepted within 30 days of purchase if the product is unused and in its original packaging.</li><li id="scenario-1-reference-sentence-2">Refunds are issued to the original payment method within 5 business days after approval.</li><li id="scenario-1-reference-sentence-3">Standard shipping costs $5.</li></ol>
+  </section>
+</section><section id="scenario-2" class="scenario">
+  <header>
+    <h1>Claim verification report</h1>
+    <p class="meta">Reference: scenario_b_unsupported/reference.txt<br>Answer: scenario_b_unsupported/answer.txt</p>
+    <p class="summary">1 claims · 0 supported · 0 partially supported · 0 contradicted · 1 not supported · 0 off topic</p>
+  </header>
+  <article class="claim"><div class="claim-heading"><h2>Refunds can be requested through the mobile app.</h2><span class="verdict not_supported">NOT SUPPORTED</span></div><p>No reference sentence meets the 70% content-word overlap threshold; this means unsupported by this reference, not necessarily false.</p><blockquote><strong>Reference evidence</strong><br><a href="#scenario-2-reference-sentence-1">Returns are accepted within 30 days of purchase if the product is unused and in its original packaging.</a></blockquote></article>
+  <section>
+    <h2>Required facts left out</h2>
+    <p class="empty">No explicitly mandatory facts appear to be missing.</p>
+  </section>
+  <section class="note">
+    <strong>Where this checker can get it wrong</strong>
+    <p>It relies on sentence splitting, hand-picked synonyms, and word overlap. It can miss paraphrases or mistake shared words for shared meaning; review the evidence before relying on a verdict. Only statements with explicit mandatory wording are checked for omissions.</p>
+  </section>
+  <section id="scenario-2-reference-document" class="claim">
+    <h2>Reference document: scenario_b_unsupported/reference.txt</h2>
+    <ol><li id="scenario-2-reference-sentence-1">Returns are accepted within 30 days of purchase if the product is unused and in its original packaging.</li><li id="scenario-2-reference-sentence-2">Refunds are issued to the original payment method within 5 business days after approval.</li><li id="scenario-2-reference-sentence-3">Standard shipping costs $5.</li></ol>
+  </section>
+</section><section id="scenario-3" class="scenario">
+  <header>
+    <h1>Claim verification report</h1>
+    <p class="meta">Reference: scenario_c_partial/reference.txt<br>Answer: scenario_c_partial/answer.txt</p>
+    <p class="summary">1 claims · 0 supported · 1 partially supported · 0 contradicted · 0 not supported · 0 off topic</p>
+  </header>
+  <article class="claim"><div class="claim-heading"><h2>Customers can return products within 30 days of purchase, and shipping is always free.</h2><span class="verdict partially_supported">PARTIALLY SUPPORTED</span></div><p>1 claim clause(s) are supported; 1 clause(s) directly contradict the reference.</p><blockquote><strong>Reference evidence</strong><br><a href="#scenario-3-reference-sentence-1">Returns are accepted within 30 days of purchase if the product is unused and in its original packaging.</a><br><a href="#scenario-3-reference-sentence-3">Standard shipping costs $5.</a></blockquote></article>
+  <section>
+    <h2>Required facts left out</h2>
+    <p class="empty">No explicitly mandatory facts appear to be missing.</p>
+  </section>
+  <section class="note">
+    <strong>Where this checker can get it wrong</strong>
+    <p>It relies on sentence splitting, hand-picked synonyms, and word overlap. It can miss paraphrases or mistake shared words for shared meaning; review the evidence before relying on a verdict. Only statements with explicit mandatory wording are checked for omissions.</p>
+  </section>
+  <section id="scenario-3-reference-document" class="claim">
+    <h2>Reference document: scenario_c_partial/reference.txt</h2>
+    <ol><li id="scenario-3-reference-sentence-1">Returns are accepted within 30 days of purchase if the product is unused and in its original packaging.</li><li id="scenario-3-reference-sentence-2">Refunds are issued to the original payment method within 5 business days after approval.</li><li id="scenario-3-reference-sentence-3">Standard shipping costs $5.</li></ol>
+  </section>
+</section><section id="scenario-4" class="scenario">
+  <header>
+    <h1>Claim verification report</h1>
+    <p class="meta">Reference: scenario_d_contradicted/reference.txt<br>Answer: scenario_d_contradicted/answer.txt</p>
+    <p class="summary">2 claims · 0 supported · 0 partially supported · 2 contradicted · 0 not supported · 0 off topic</p>
+  </header>
+  <article class="claim"><div class="claim-heading"><h2>Refunds are issued within 10 business days after approval.</h2><span class="verdict contradicted">CONTRADICTED</span></div><p>The claim contradicts the numeric detail in the reference.</p><blockquote><strong>Reference evidence</strong><br><a href="#scenario-4-reference-sentence-1">Refunds are issued within 5 business days after approval.</a></blockquote></article><article class="claim"><div class="claim-heading"><h2>Shipping is free.</h2><span class="verdict contradicted">CONTRADICTED</span></div><p>The claim uses a term that directly conflicts with the reference.</p><blockquote><strong>Reference evidence</strong><br><a href="#scenario-4-reference-sentence-2">Shipping costs $5.</a></blockquote></article>
+  <section>
+    <h2>Required facts left out</h2>
+    <p class="empty">No explicitly mandatory facts appear to be missing.</p>
+  </section>
+  <section class="note">
+    <strong>Where this checker can get it wrong</strong>
+    <p>It relies on sentence splitting, hand-picked synonyms, and word overlap. It can miss paraphrases or mistake shared words for shared meaning; review the evidence before relying on a verdict. Only statements with explicit mandatory wording are checked for omissions.</p>
+  </section>
+  <section id="scenario-4-reference-document" class="claim">
+    <h2>Reference document: scenario_d_contradicted/reference.txt</h2>
+    <ol><li id="scenario-4-reference-sentence-1">Refunds are issued within 5 business days after approval.</li><li id="scenario-4-reference-sentence-2">Shipping costs $5.</li></ol>
+  </section>
+</section><section id="scenario-5" class="scenario">
+  <header>
+    <h1>Claim verification report</h1>
+    <p class="meta">Reference: scenario_e_off_topic/reference.txt<br>Answer: scenario_e_off_topic/answer.txt</p>
+    <p class="summary">1 claims · 0 supported · 0 partially supported · 0 contradicted · 0 not supported · 1 off topic</p>
+  </header>
+  <article class="claim"><div class="claim-heading"><h2>The downtown store has a rooftop garden and sells handmade pottery.</h2><span class="verdict off_topic">OFF TOPIC</span></div><p>The claim has no meaningful content-word overlap with the reference, so it appears off topic.</p><blockquote><strong>Reference evidence</strong><br>No matching evidence found.</blockquote></article>
+  <section>
+    <h2>Required facts left out</h2>
+    <p class="empty">No explicitly mandatory facts appear to be missing.</p>
+  </section>
+  <section class="note">
+    <strong>Where this checker can get it wrong</strong>
+    <p>It relies on sentence splitting, hand-picked synonyms, and word overlap. It can miss paraphrases or mistake shared words for shared meaning; review the evidence before relying on a verdict. Only statements with explicit mandatory wording are checked for omissions.</p>
+  </section>
+  <section id="scenario-5-reference-document" class="claim">
+    <h2>Reference document: scenario_e_off_topic/reference.txt</h2>
+    <ol><li id="scenario-5-reference-sentence-1">Returns are accepted within 30 days of purchase.</li><li id="scenario-5-reference-sentence-2">Refunds are issued within 5 business days after approval.</li></ol>
+  </section>
+</section><section id="scenario-6" class="scenario">
+  <header>
+    <h1>Claim verification report</h1>
+    <p class="meta">Reference: scenario_f_required_omission/reference.txt<br>Answer: scenario_f_required_omission/answer.txt</p>
+    <p class="summary">1 claims · 1 supported · 0 partially supported · 0 contradicted · 0 not supported · 0 off topic</p>
+  </header>
+  <article class="claim"><div class="claim-heading"><h2>Returns are accepted within 30 days of purchase.</h2><span class="verdict supported">SUPPORTED</span></div><p>All 1 claim clause(s) meet the 70% content-word overlap threshold, with matching numbers and negation.</p><blockquote><strong>Reference evidence</strong><br><a href="#scenario-6-reference-sentence-2">Returns are accepted within 30 days of purchase.</a></blockquote></article>
+  <section>
+    <h2>Required facts left out</h2>
+    <article class="claim omission"><h2>Customers must provide proof of purchase for returns.</h2><p>This reference statement is explicitly mandatory but was not found in the answer.</p><blockquote><strong>Required reference fact</strong><br><a href="#scenario-6-reference-sentence-1">Customers must provide proof of purchase for returns.</a></blockquote></article>
+  </section>
+  <section class="note">
+    <strong>Where this checker can get it wrong</strong>
+    <p>It relies on sentence splitting, hand-picked synonyms, and word overlap. It can miss paraphrases or mistake shared words for shared meaning; review the evidence before relying on a verdict. Only statements with explicit mandatory wording are checked for omissions.</p>
+  </section>
+  <section id="scenario-6-reference-document" class="claim">
+    <h2>Reference document: scenario_f_required_omission/reference.txt</h2>
+    <ol><li id="scenario-6-reference-sentence-1">Customers must provide proof of purchase for returns.</li><li id="scenario-6-reference-sentence-2">Returns are accepted within 30 days of purchase.</li></ol>
+  </section>
+</section><section id="scenario-7" class="scenario">
+  <header>
+    <h1>Claim verification report</h1>
+    <p class="meta">Reference: scenario_g_supported/reference.txt<br>Answer: scenario_g_supported/answer.txt</p>
+    <p class="summary">1 claims · 1 supported · 0 partially supported · 0 contradicted · 0 not supported · 0 off topic</p>
+  </header>
+  <article class="claim"><div class="claim-heading"><h2>Members can cancel a reservation up to 24 hours before check-in.</h2><span class="verdict supported">SUPPORTED</span></div><p>All 1 claim clause(s) meet the 70% content-word overlap threshold, with matching numbers and negation.</p><blockquote><strong>Reference evidence</strong><br><a href="#scenario-7-reference-sentence-1">Members may cancel a reservation up to 24 hours before check-in.</a></blockquote></article>
+  <section>
+    <h2>Required facts left out</h2>
+    <p class="empty">No explicitly mandatory facts appear to be missing.</p>
+  </section>
+  <section class="note">
+    <strong>Where this checker can get it wrong</strong>
+    <p>It relies on sentence splitting, hand-picked synonyms, and word overlap. It can miss paraphrases or mistake shared words for shared meaning; review the evidence before relying on a verdict. Only statements with explicit mandatory wording are checked for omissions.</p>
+  </section>
+  <section id="scenario-7-reference-document" class="claim">
+    <h2>Reference document: scenario_g_supported/reference.txt</h2>
+    <ol><li id="scenario-7-reference-sentence-1">Members may cancel a reservation up to 24 hours before check-in.</li><li id="scenario-7-reference-sentence-2">Approved refunds go to the original payment method within 7 business days.</li></ol>
+  </section>
+</section><section id="scenario-8" class="scenario">
+  <header>
+    <h1>Claim verification report</h1>
+    <p class="meta">Reference: scenario_h_unsupported/reference.txt<br>Answer: scenario_h_unsupported/answer.txt</p>
+    <p class="summary">1 claims · 0 supported · 0 partially supported · 0 contradicted · 1 not supported · 0 off topic</p>
+  </header>
+  <article class="claim"><div class="claim-heading"><h2>Late checkout requests can be made by phone.</h2><span class="verdict not_supported">NOT SUPPORTED</span></div><p>No reference sentence meets the 70% content-word overlap threshold; this means unsupported by this reference, not necessarily false.</p><blockquote><strong>Reference evidence</strong><br><a href="#scenario-8-reference-sentence-1">Guests may request late checkout at the front desk.</a></blockquote></article>
+  <section>
+    <h2>Required facts left out</h2>
+    <p class="empty">No explicitly mandatory facts appear to be missing.</p>
+  </section>
+  <section class="note">
+    <strong>Where this checker can get it wrong</strong>
+    <p>It relies on sentence splitting, hand-picked synonyms, and word overlap. It can miss paraphrases or mistake shared words for shared meaning; review the evidence before relying on a verdict. Only statements with explicit mandatory wording are checked for omissions.</p>
+  </section>
+  <section id="scenario-8-reference-document" class="claim">
+    <h2>Reference document: scenario_h_unsupported/reference.txt</h2>
+    <ol><li id="scenario-8-reference-sentence-1">Guests may request late checkout at the front desk.</li><li id="scenario-8-reference-sentence-2">Standard checkout is at 11 am.</li></ol>
+  </section>
+</section><section id="scenario-9" class="scenario">
+  <header>
+    <h1>Claim verification report</h1>
+    <p class="meta">Reference: scenario_i_partial/reference.txt<br>Answer: scenario_i_partial/answer.txt</p>
+    <p class="summary">1 claims · 0 supported · 1 partially supported · 0 contradicted · 0 not supported · 0 off topic</p>
+  </header>
+  <article class="claim"><div class="claim-heading"><h2>Breakfast is included with every room booking, and parking is free.</h2><span class="verdict partially_supported">PARTIALLY SUPPORTED</span></div><p>1 claim clause(s) are supported; 1 clause(s) directly contradict the reference.</p><blockquote><strong>Reference evidence</strong><br><a href="#scenario-9-reference-sentence-1">Breakfast is included with every room booking.</a><br><a href="#scenario-9-reference-sentence-2">Parking costs $10 per night.</a></blockquote></article>
+  <section>
+    <h2>Required facts left out</h2>
+    <p class="empty">No explicitly mandatory facts appear to be missing.</p>
+  </section>
+  <section class="note">
+    <strong>Where this checker can get it wrong</strong>
+    <p>It relies on sentence splitting, hand-picked synonyms, and word overlap. It can miss paraphrases or mistake shared words for shared meaning; review the evidence before relying on a verdict. Only statements with explicit mandatory wording are checked for omissions.</p>
+  </section>
+  <section id="scenario-9-reference-document" class="claim">
+    <h2>Reference document: scenario_i_partial/reference.txt</h2>
+    <ol><li id="scenario-9-reference-sentence-1">Breakfast is included with every room booking.</li><li id="scenario-9-reference-sentence-2">Parking costs $10 per night.</li></ol>
+  </section>
+</section><section id="scenario-10" class="scenario">
+  <header>
+    <h1>Claim verification report</h1>
+    <p class="meta">Reference: scenario_j_contradicted/reference.txt<br>Answer: scenario_j_contradicted/answer.txt</p>
+    <p class="summary">1 claims · 0 supported · 0 partially supported · 1 contradicted · 0 not supported · 0 off topic</p>
+  </header>
+  <article class="claim"><div class="claim-heading"><h2>Pets are permitted in guest rooms.</h2><span class="verdict contradicted">CONTRADICTED</span></div><p>The claim contradicts the reference&#x27;s negation or polarity.</p><blockquote><strong>Reference evidence</strong><br><a href="#scenario-10-reference-sentence-1">Pets are not permitted in guest rooms.</a></blockquote></article>
+  <section>
+    <h2>Required facts left out</h2>
+    <p class="empty">No explicitly mandatory facts appear to be missing.</p>
+  </section>
+  <section class="note">
+    <strong>Where this checker can get it wrong</strong>
+    <p>It relies on sentence splitting, hand-picked synonyms, and word overlap. It can miss paraphrases or mistake shared words for shared meaning; review the evidence before relying on a verdict. Only statements with explicit mandatory wording are checked for omissions.</p>
+  </section>
+  <section id="scenario-10-reference-document" class="claim">
+    <h2>Reference document: scenario_j_contradicted/reference.txt</h2>
+    <ol><li id="scenario-10-reference-sentence-1">Pets are not permitted in guest rooms.</li></ol>
+  </section>
+</section><section id="scenario-11" class="scenario">
+  <header>
+    <h1>Claim verification report</h1>
+    <p class="meta">Reference: scenario_k_off_topic/reference.txt<br>Answer: scenario_k_off_topic/answer.txt</p>
+    <p class="summary">1 claims · 0 supported · 0 partially supported · 0 contradicted · 0 not supported · 1 off topic</p>
+  </header>
+  <article class="claim"><div class="claim-heading"><h2>The city aquarium opens at 9 am and sells family tickets.</h2><span class="verdict off_topic">OFF TOPIC</span></div><p>The claim has no meaningful content-word overlap with the reference, so it appears off topic.</p><blockquote><strong>Reference evidence</strong><br>No matching evidence found.</blockquote></article>
+  <section>
+    <h2>Required facts left out</h2>
+    <p class="empty">No explicitly mandatory facts appear to be missing.</p>
+  </section>
+  <section class="note">
+    <strong>Where this checker can get it wrong</strong>
+    <p>It relies on sentence splitting, hand-picked synonyms, and word overlap. It can miss paraphrases or mistake shared words for shared meaning; review the evidence before relying on a verdict. Only statements with explicit mandatory wording are checked for omissions.</p>
+  </section>
+  <section id="scenario-11-reference-document" class="claim">
+    <h2>Reference document: scenario_k_off_topic/reference.txt</h2>
+    <ol><li id="scenario-11-reference-sentence-1">Customers may return unused items within 30 days of purchase.</li></ol>
+  </section>
+</section><section id="scenario-12" class="scenario">
+  <header>
+    <h1>Claim verification report</h1>
+    <p class="meta">Reference: scenario_l_required_omission/reference.txt<br>Answer: scenario_l_required_omission/answer.txt</p>
+    <p class="summary">1 claims · 1 supported · 0 partially supported · 0 contradicted · 0 not supported · 0 off topic</p>
+  </header>
+  <article class="claim"><div class="claim-heading"><h2>Check-in begins at 3 pm.</h2><span class="verdict supported">SUPPORTED</span></div><p>All 1 claim clause(s) meet the 70% content-word overlap threshold, with matching numbers and negation.</p><blockquote><strong>Reference evidence</strong><br><a href="#scenario-12-reference-sentence-2">Check-in begins at 3 pm.</a></blockquote></article>
+  <section>
+    <h2>Required facts left out</h2>
+    <article class="claim omission"><h2>Guests must show photo ID at check-in.</h2><p>This reference statement is explicitly mandatory but was not found in the answer.</p><blockquote><strong>Required reference fact</strong><br><a href="#scenario-12-reference-sentence-1">Guests must show photo ID at check-in.</a></blockquote></article>
+  </section>
+  <section class="note">
+    <strong>Where this checker can get it wrong</strong>
+    <p>It relies on sentence splitting, hand-picked synonyms, and word overlap. It can miss paraphrases or mistake shared words for shared meaning; review the evidence before relying on a verdict. Only statements with explicit mandatory wording are checked for omissions.</p>
+  </section>
+  <section id="scenario-12-reference-document" class="claim">
+    <h2>Reference document: scenario_l_required_omission/reference.txt</h2>
+    <ol><li id="scenario-12-reference-sentence-1">Guests must show photo ID at check-in.</li><li id="scenario-12-reference-sentence-2">Check-in begins at 3 pm.</li></ol>
+  </section>
+</section><section id="scenario-13" class="scenario">
+  <header>
+    <h1>Claim verification report</h1>
+    <p class="meta">Reference: scenario_m_supported/reference.txt<br>Answer: scenario_m_supported/answer.txt</p>
+    <p class="summary">1 claims · 1 supported · 0 partially supported · 0 contradicted · 0 not supported · 0 off topic</p>
+  </header>
+  <article class="claim"><div class="claim-heading"><h2>Orders are delivered within 2 working days after payment is confirmed.</h2><span class="verdict supported">SUPPORTED</span></div><p>All 1 claim clause(s) meet the 70% content-word overlap threshold, with matching numbers and negation.</p><blockquote><strong>Reference evidence</strong><br><a href="#scenario-13-reference-sentence-1">Orders ship within 2 business days after payment is confirmed.</a></blockquote></article>
+  <section>
+    <h2>Required facts left out</h2>
+    <p class="empty">No explicitly mandatory facts appear to be missing.</p>
+  </section>
+  <section class="note">
+    <strong>Where this checker can get it wrong</strong>
+    <p>It relies on sentence splitting, hand-picked synonyms, and word overlap. It can miss paraphrases or mistake shared words for shared meaning; review the evidence before relying on a verdict. Only statements with explicit mandatory wording are checked for omissions.</p>
+  </section>
+  <section id="scenario-13-reference-document" class="claim">
+    <h2>Reference document: scenario_m_supported/reference.txt</h2>
+    <ol><li id="scenario-13-reference-sentence-1">Orders ship within 2 business days after payment is confirmed.</li></ol>
+  </section>
+</section><section id="scenario-14" class="scenario">
+  <header>
+    <h1>Claim verification report</h1>
+    <p class="meta">Reference: scenario_n_supported/reference.txt<br>Answer: scenario_n_supported/answer.txt</p>
+    <p class="summary">1 claims · 1 supported · 0 partially supported · 0 contradicted · 0 not supported · 0 off topic</p>
+  </header>
+  <article class="claim"><div class="claim-heading"><h2>The warranty covers defects for 1 year after purchase.</h2><span class="verdict supported">SUPPORTED</span></div><p>All 1 claim clause(s) meet the 70% content-word overlap threshold, with matching numbers and negation.</p><blockquote><strong>Reference evidence</strong><br><a href="#scenario-14-reference-sentence-1">The warranty covers defects for one year after purchase.</a></blockquote></article>
+  <section>
+    <h2>Required facts left out</h2>
+    <p class="empty">No explicitly mandatory facts appear to be missing.</p>
+  </section>
+  <section class="note">
+    <strong>Where this checker can get it wrong</strong>
+    <p>It relies on sentence splitting, hand-picked synonyms, and word overlap. It can miss paraphrases or mistake shared words for shared meaning; review the evidence before relying on a verdict. Only statements with explicit mandatory wording are checked for omissions.</p>
+  </section>
+  <section id="scenario-14-reference-document" class="claim">
+    <h2>Reference document: scenario_n_supported/reference.txt</h2>
+    <ol><li id="scenario-14-reference-sentence-1">The warranty covers defects for one year after purchase.</li></ol>
+  </section>
+</section><section id="scenario-15" class="scenario">
+  <header>
+    <h1>Claim verification report</h1>
+    <p class="meta">Reference: scenario_o_unsupported/reference.txt<br>Answer: scenario_o_unsupported/answer.txt</p>
+    <p class="summary">1 claims · 0 supported · 0 partially supported · 0 contradicted · 1 not supported · 0 off topic</p>
+  </header>
+  <article class="claim"><div class="claim-heading"><h2>Cancellation requests are processed within 2 hours.</h2><span class="verdict not_supported">NOT SUPPORTED</span></div><p>No reference sentence meets the 70% content-word overlap threshold; this means unsupported by this reference, not necessarily false.</p><blockquote><strong>Reference evidence</strong><br><a href="#scenario-15-reference-sentence-1">Cancellations are allowed before dispatch.</a></blockquote></article>
+  <section>
+    <h2>Required facts left out</h2>
+    <p class="empty">No explicitly mandatory facts appear to be missing.</p>
+  </section>
+  <section class="note">
+    <strong>Where this checker can get it wrong</strong>
+    <p>It relies on sentence splitting, hand-picked synonyms, and word overlap. It can miss paraphrases or mistake shared words for shared meaning; review the evidence before relying on a verdict. Only statements with explicit mandatory wording are checked for omissions.</p>
+  </section>
+  <section id="scenario-15-reference-document" class="claim">
+    <h2>Reference document: scenario_o_unsupported/reference.txt</h2>
+    <ol><li id="scenario-15-reference-sentence-1">Cancellations are allowed before dispatch.</li><li id="scenario-15-reference-sentence-2">A $10 fee applies after dispatch.</li></ol>
+  </section>
+</section><section id="scenario-16" class="scenario">
+  <header>
+    <h1>Claim verification report</h1>
+    <p class="meta">Reference: scenario_p_unsupported/reference.txt<br>Answer: scenario_p_unsupported/answer.txt</p>
+    <p class="summary">1 claims · 0 supported · 0 partially supported · 0 contradicted · 1 not supported · 0 off topic</p>
+  </header>
+  <article class="claim"><div class="claim-heading"><h2>Warranty claims must be filed online.</h2><span class="verdict not_supported">NOT SUPPORTED</span></div><p>No reference sentence meets the 70% content-word overlap threshold; this means unsupported by this reference, not necessarily false.</p><blockquote><strong>Reference evidence</strong><br><a href="#scenario-16-reference-sentence-1">A receipt is required for warranty claims.</a></blockquote></article>
+  <section>
+    <h2>Required facts left out</h2>
+    <article class="claim omission"><h2>A receipt is required for warranty claims.</h2><p>This reference statement is explicitly mandatory but was not found in the answer.</p><blockquote><strong>Required reference fact</strong><br><a href="#scenario-16-reference-sentence-1">A receipt is required for warranty claims.</a></blockquote></article>
+  </section>
+  <section class="note">
+    <strong>Where this checker can get it wrong</strong>
+    <p>It relies on sentence splitting, hand-picked synonyms, and word overlap. It can miss paraphrases or mistake shared words for shared meaning; review the evidence before relying on a verdict. Only statements with explicit mandatory wording are checked for omissions.</p>
+  </section>
+  <section id="scenario-16-reference-document" class="claim">
+    <h2>Reference document: scenario_p_unsupported/reference.txt</h2>
+    <ol><li id="scenario-16-reference-sentence-1">A receipt is required for warranty claims.</li><li id="scenario-16-reference-sentence-2">The warranty covers manufacturing defects for 2 years.</li></ol>
+  </section>
+</section><section id="scenario-17" class="scenario">
+  <header>
+    <h1>Claim verification report</h1>
+    <p class="meta">Reference: scenario_q_partial/reference.txt<br>Answer: scenario_q_partial/answer.txt</p>
+    <p class="summary">1 claims · 0 supported · 1 partially supported · 0 contradicted · 0 not supported · 0 off topic</p>
+  </header>
+  <article class="claim"><div class="claim-heading"><h2>Returns must include the original receipt and refunds are issued within 7 days, but exchanges are always free.</h2><span class="verdict partially_supported">PARTIALLY SUPPORTED</span></div><p>2 of 3 claim clauses meet the 70% overlap threshold; the remaining detail is not fully supported.</p><blockquote><strong>Reference evidence</strong><br><a href="#scenario-17-reference-sentence-1">Returns must include the original receipt.</a><br><a href="#scenario-17-reference-sentence-2">Refunds are issued within 7 days.</a></blockquote></article>
+  <section>
+    <h2>Required facts left out</h2>
+    <p class="empty">No explicitly mandatory facts appear to be missing.</p>
+  </section>
+  <section class="note">
+    <strong>Where this checker can get it wrong</strong>
+    <p>It relies on sentence splitting, hand-picked synonyms, and word overlap. It can miss paraphrases or mistake shared words for shared meaning; review the evidence before relying on a verdict. Only statements with explicit mandatory wording are checked for omissions.</p>
+  </section>
+  <section id="scenario-17-reference-document" class="claim">
+    <h2>Reference document: scenario_q_partial/reference.txt</h2>
+    <ol><li id="scenario-17-reference-sentence-1">Returns must include the original receipt.</li><li id="scenario-17-reference-sentence-2">Refunds are issued within 7 days.</li></ol>
+  </section>
+</section><section id="scenario-18" class="scenario">
+  <header>
+    <h1>Claim verification report</h1>
+    <p class="meta">Reference: scenario_r_partial/reference.txt<br>Answer: scenario_r_partial/answer.txt</p>
+    <p class="summary">1 claims · 0 supported · 1 partially supported · 0 contradicted · 0 not supported · 0 off topic</p>
+  </header>
+  <article class="claim"><div class="claim-heading"><h2>Delivery costs $8, and the estimated arrival is 2 days.</h2><span class="verdict partially_supported">PARTIALLY SUPPORTED</span></div><p>1 of 2 claim clauses meet the 70% overlap threshold; the remaining detail is not fully supported.</p><blockquote><strong>Reference evidence</strong><br><a href="#scenario-18-reference-sentence-1">Delivery costs $8.</a></blockquote></article>
+  <section>
+    <h2>Required facts left out</h2>
+    <p class="empty">No explicitly mandatory facts appear to be missing.</p>
+  </section>
+  <section class="note">
+    <strong>Where this checker can get it wrong</strong>
+    <p>It relies on sentence splitting, hand-picked synonyms, and word overlap. It can miss paraphrases or mistake shared words for shared meaning; review the evidence before relying on a verdict. Only statements with explicit mandatory wording are checked for omissions.</p>
+  </section>
+  <section id="scenario-18-reference-document" class="claim">
+    <h2>Reference document: scenario_r_partial/reference.txt</h2>
+    <ol><li id="scenario-18-reference-sentence-1">Delivery costs $8.</li><li id="scenario-18-reference-sentence-2">Delivery usually takes 3 to 5 business days.</li></ol>
+  </section>
+</section><section id="scenario-19" class="scenario">
+  <header>
+    <h1>Claim verification report</h1>
+    <p class="meta">Reference: scenario_s_contradicted/reference.txt<br>Answer: scenario_s_contradicted/answer.txt</p>
+    <p class="summary">1 claims · 0 supported · 0 partially supported · 1 contradicted · 0 not supported · 0 off topic</p>
+  </header>
+  <article class="claim"><div class="claim-heading"><h2>Items may be returned within 60 days of purchase.</h2><span class="verdict contradicted">CONTRADICTED</span></div><p>The claim contradicts the numeric detail in the reference.</p><blockquote><strong>Reference evidence</strong><br><a href="#scenario-19-reference-sentence-1">Items must be returned within 30 days of purchase.</a></blockquote></article>
+  <section>
+    <h2>Required facts left out</h2>
+    <article class="claim omission"><h2>Items must be returned within 30 days of purchase.</h2><p>The answer mentions similar details but does not clearly preserve the requirement.</p><blockquote><strong>Required reference fact</strong><br><a href="#scenario-19-reference-sentence-1">Items must be returned within 30 days of purchase.</a></blockquote></article>
+  </section>
+  <section class="note">
+    <strong>Where this checker can get it wrong</strong>
+    <p>It relies on sentence splitting, hand-picked synonyms, and word overlap. It can miss paraphrases or mistake shared words for shared meaning; review the evidence before relying on a verdict. Only statements with explicit mandatory wording are checked for omissions.</p>
+  </section>
+  <section id="scenario-19-reference-document" class="claim">
+    <h2>Reference document: scenario_s_contradicted/reference.txt</h2>
+    <ol><li id="scenario-19-reference-sentence-1">Items must be returned within 30 days of purchase.</li></ol>
+  </section>
+</section><section id="scenario-20" class="scenario">
+  <header>
+    <h1>Claim verification report</h1>
+    <p class="meta">Reference: scenario_t_contradicted/reference.txt<br>Answer: scenario_t_contradicted/answer.txt</p>
+    <p class="summary">1 claims · 0 supported · 0 partially supported · 1 contradicted · 0 not supported · 0 off topic</p>
+  </header>
+  <article class="claim"><div class="claim-heading"><h2>Digital purchases are refundable.</h2><span class="verdict contradicted">CONTRADICTED</span></div><p>The claim contradicts the reference&#x27;s negation or polarity.</p><blockquote><strong>Reference evidence</strong><br><a href="#scenario-20-reference-sentence-1">Digital purchases are not refundable.</a></blockquote></article>
+  <section>
+    <h2>Required facts left out</h2>
+    <p class="empty">No explicitly mandatory facts appear to be missing.</p>
+  </section>
+  <section class="note">
+    <strong>Where this checker can get it wrong</strong>
+    <p>It relies on sentence splitting, hand-picked synonyms, and word overlap. It can miss paraphrases or mistake shared words for shared meaning; review the evidence before relying on a verdict. Only statements with explicit mandatory wording are checked for omissions.</p>
+  </section>
+  <section id="scenario-20-reference-document" class="claim">
+    <h2>Reference document: scenario_t_contradicted/reference.txt</h2>
+    <ol><li id="scenario-20-reference-sentence-1">Digital purchases are not refundable.</li></ol>
+  </section>
+</section><section id="scenario-21" class="scenario">
+  <header>
+    <h1>Claim verification report</h1>
+    <p class="meta">Reference: scenario_u_off_topic/reference.txt<br>Answer: scenario_u_off_topic/answer.txt</p>
+    <p class="summary">1 claims · 0 supported · 0 partially supported · 0 contradicted · 0 not supported · 1 off topic</p>
+  </header>
+  <article class="claim"><div class="claim-heading"><h2>Our cafe serves seasonal soups and locally roasted coffee.</h2><span class="verdict off_topic">OFF TOPIC</span></div><p>The claim has no meaningful content-word overlap with the reference, so it appears off topic.</p><blockquote><strong>Reference evidence</strong><br>No matching evidence found.</blockquote></article>
+  <section>
+    <h2>Required facts left out</h2>
+    <p class="empty">No explicitly mandatory facts appear to be missing.</p>
+  </section>
+  <section class="note">
+    <strong>Where this checker can get it wrong</strong>
+    <p>It relies on sentence splitting, hand-picked synonyms, and word overlap. It can miss paraphrases or mistake shared words for shared meaning; review the evidence before relying on a verdict. Only statements with explicit mandatory wording are checked for omissions.</p>
+  </section>
+  <section id="scenario-21-reference-document" class="claim">
+    <h2>Reference document: scenario_u_off_topic/reference.txt</h2>
+    <ol><li id="scenario-21-reference-sentence-1">Unused items may be returned within 30 days of purchase.</li></ol>
+  </section>
+</section><section id="scenario-22" class="scenario">
+  <header>
+    <h1>Claim verification report</h1>
+    <p class="meta">Reference: scenario_v_off_topic/reference.txt<br>Answer: scenario_v_off_topic/answer.txt</p>
+    <p class="summary">1 claims · 0 supported · 0 partially supported · 0 contradicted · 0 not supported · 1 off topic</p>
+  </header>
+  <article class="claim"><div class="claim-heading"><h2>The employee handbook lists 12 paid holidays.</h2><span class="verdict off_topic">OFF TOPIC</span></div><p>The claim has no meaningful content-word overlap with the reference, so it appears off topic.</p><blockquote><strong>Reference evidence</strong><br>No matching evidence found.</blockquote></article>
+  <section>
+    <h2>Required facts left out</h2>
+    <p class="empty">No explicitly mandatory facts appear to be missing.</p>
+  </section>
+  <section class="note">
+    <strong>Where this checker can get it wrong</strong>
+    <p>It relies on sentence splitting, hand-picked synonyms, and word overlap. It can miss paraphrases or mistake shared words for shared meaning; review the evidence before relying on a verdict. Only statements with explicit mandatory wording are checked for omissions.</p>
+  </section>
+  <section id="scenario-22-reference-document" class="claim">
+    <h2>Reference document: scenario_v_off_topic/reference.txt</h2>
+    <ol><li id="scenario-22-reference-sentence-1">Standard delivery costs $6 and takes 4 business days.</li></ol>
+  </section>
+</section><section id="scenario-23" class="scenario">
+  <header>
+    <h1>Claim verification report</h1>
+    <p class="meta">Reference: scenario_w_required_omission/reference.txt<br>Answer: scenario_w_required_omission/answer.txt</p>
+    <p class="summary">1 claims · 1 supported · 0 partially supported · 0 contradicted · 0 not supported · 0 off topic</p>
+  </header>
+  <article class="claim"><div class="claim-heading"><h2>Delivery usually takes 3 days.</h2><span class="verdict supported">SUPPORTED</span></div><p>All 1 claim clause(s) meet the 70% content-word overlap threshold, with matching numbers and negation.</p><blockquote><strong>Reference evidence</strong><br><a href="#scenario-23-reference-sentence-2">Delivery usually takes 3 days.</a></blockquote></article>
+  <section>
+    <h2>Required facts left out</h2>
+    <article class="claim omission"><h2>Customers are required to keep the tracking number until delivery.</h2><p>This reference statement is explicitly mandatory but was not found in the answer.</p><blockquote><strong>Required reference fact</strong><br><a href="#scenario-23-reference-sentence-1">Customers are required to keep the tracking number until delivery.</a></blockquote></article>
+  </section>
+  <section class="note">
+    <strong>Where this checker can get it wrong</strong>
+    <p>It relies on sentence splitting, hand-picked synonyms, and word overlap. It can miss paraphrases or mistake shared words for shared meaning; review the evidence before relying on a verdict. Only statements with explicit mandatory wording are checked for omissions.</p>
+  </section>
+  <section id="scenario-23-reference-document" class="claim">
+    <h2>Reference document: scenario_w_required_omission/reference.txt</h2>
+    <ol><li id="scenario-23-reference-sentence-1">Customers are required to keep the tracking number until delivery.</li><li id="scenario-23-reference-sentence-2">Delivery usually takes 3 days.</li></ol>
+  </section>
+</section><section id="scenario-24" class="scenario">
+  <header>
+    <h1>Claim verification report</h1>
+    <p class="meta">Reference: scenario_x_required_omission/reference.txt<br>Answer: scenario_x_required_omission/answer.txt</p>
+    <p class="summary">1 claims · 1 supported · 0 partially supported · 0 contradicted · 0 not supported · 0 off topic</p>
+  </header>
+  <article class="claim"><div class="claim-heading"><h2>Subscriptions renew annually.</h2><span class="verdict supported">SUPPORTED</span></div><p>All 1 claim clause(s) meet the 70% content-word overlap threshold, with matching numbers and negation.</p><blockquote><strong>Reference evidence</strong><br><a href="#scenario-24-reference-sentence-2">Subscriptions renew annually.</a></blockquote></article>
+  <section>
+    <h2>Required facts left out</h2>
+    <article class="claim omission"><h2>Customers shall provide written notice before cancelling a subscription.</h2><p>This reference statement is explicitly mandatory but was not found in the answer.</p><blockquote><strong>Required reference fact</strong><br><a href="#scenario-24-reference-sentence-1">Customers shall provide written notice before cancelling a subscription.</a></blockquote></article>
+  </section>
+  <section class="note">
+    <strong>Where this checker can get it wrong</strong>
+    <p>It relies on sentence splitting, hand-picked synonyms, and word overlap. It can miss paraphrases or mistake shared words for shared meaning; review the evidence before relying on a verdict. Only statements with explicit mandatory wording are checked for omissions.</p>
+  </section>
+  <section id="scenario-24-reference-document" class="claim">
+    <h2>Reference document: scenario_x_required_omission/reference.txt</h2>
+    <ol><li id="scenario-24-reference-sentence-1">Customers shall provide written notice before cancelling a subscription.</li><li id="scenario-24-reference-sentence-2">Subscriptions renew annually.</li></ol>
+  </section>
+</section>
+</body>
+</html>
